@@ -27,8 +27,8 @@ Full ALU:
 
 
 ### Breadboard CAD
+<img width="1448" height="882" alt="image" src="https://github.com/user-attachments/assets/38a708d7-bf91-4afe-aa63-9dcdb1a3e0f6" />
 
-![alt text](FinalCPU_8bit_bb.png)
 
 ### 3-bit adder and LED display
 
