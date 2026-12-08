@@ -20,6 +20,11 @@ The biggest difference from LTspice is that the real circuit does not tell me wh
 
 ![alt text](8-Bit-Add-Subtract.png)
 
+Full ALU:
+
+<img width="1358" height="984" alt="image" src="https://github.com/user-attachments/assets/24488e33-a3a5-4555-865c-4d003ed6a9ea" />
+
+
 
 ### Breadboard CAD
 
