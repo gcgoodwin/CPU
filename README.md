@@ -20,11 +20,16 @@ The biggest difference from LTspice is that the real circuit does not tell me wh
 
 ![alt text](8-Bit-Add-Subtract.png)
 
+Full ALU:
+
+<img width="1358" height="984" alt="image" src="https://github.com/user-attachments/assets/24488e33-a3a5-4555-865c-4d003ed6a9ea" />
+
 Full ALU Gate level schematic:
 ![alt text](FULL-ALU-Schematic.png)
 
 
 ### Breadboard CAD
+<img width="1448" height="882" alt="image" src="https://github.com/user-attachments/assets/38a708d7-bf91-4afe-aa63-9dcdb1a3e0f6" />
 
 ![alt text](FinalCPU_8bit_bb.png)
 ![alt text](CPU_Transient_Simulation_Register-1.png)
