@@ -6,7 +6,7 @@ The long-term goal is still a complete 8-bit CPU. I originally tried to plan eve
 
 ## Where I am right now
 
-I started in LTspice, where I could build a gate, simulate it, and check its output before connecting it to anything else. From there, I combined gates into half adders and full adders and tested an 8-bit ripple-carry design. Simulation gave me a working plan, but transferring that plan onto a breadboard has been a completely different challenge.
+I started in LTspice, where I could build a gate, simulate it, and check its output before connecting it to anything else. From there, I combined gates into half adders, full adders, and registers and tested an 8-bit ripple-carry design. Simulation gave me a working plan, but transferring that plan onto a breadboard has been a completely different challenge.
 
 I now have a working **3-bit adder/subtractor** connected to an LED display I built on breadboards. The carry-out from each adder stage feeds the carry-in of the next stage. I enter two numbers in binary using switches, and the display shows the sum in addition mode or the difference in subtraction mode.
 
@@ -20,10 +20,14 @@ The biggest difference from LTspice is that the real circuit does not tell me wh
 
 ![alt text](8-Bit-Add-Subtract.png)
 
+Full ALU Gate level schematic:
+![alt text](FULL-ALU-Schematic.png)
+
 
 ### Breadboard CAD
 
 ![alt text](FinalCPU_8bit_bb.png)
+![alt text](CPU_Transient_Simulation_Register-1.png)
 
 ### 3-bit adder and LED display
 
