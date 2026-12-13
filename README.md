@@ -30,9 +30,10 @@ Full ALU Gate level schematic:
 
 ![alt text](image-2.png)
 
-### 3-bit adder and LED display
+### 4-bit adder and LED display
 
-![Breadboard wiring for the 3-bit adder and its connected LED display](images/3-bit-build/adder-and-display.jpg)
+![alt text](image-3.png)
+![alt text](image-4.png)
 
 The adder chain and display wired together on breadboards.
 
